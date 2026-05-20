@@ -1,0 +1,17 @@
+
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Disallow: /?s=
+Disallow: /search/
+Disallow: /*?replytocom=
+Disallow: /trackback/
+Disallow: */feed/
+Disallow: /feed/
+Disallow: /comments/feed/
+Disallow: /author/
+Disallow: /tag/
+
+# Sitemap Location
+Sitemap: https://hillshiremedia.co/sitemap.xml

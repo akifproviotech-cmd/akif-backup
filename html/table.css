@@ -1,0 +1,21 @@
+.index{
+    background-color: rgba(100, 184, 223, 0.89);
+}
+.order{
+    background-color: rgb(100, 226, 26);
+}
+.yellow{
+    background-color: hwb(41 5% 18%);
+}
+.black{
+    background-color: rgb(233, 4, 42);
+}
+.pink{
+    background-color: rgb(219, 154, 165)
+}
+.blue{
+    background-color: rgb(125, 216, 243);
+}
+.learn{
+    background-color: rgb(23, 243, 243);
+}

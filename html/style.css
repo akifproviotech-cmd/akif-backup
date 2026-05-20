@@ -1,0 +1,32 @@
+.design-box {
+  background-color: rgb(214, 132, 24);
+}
+.form{
+  background-color: rgb(125, 226, 43);
+  
+}
+.hotel{
+  color:red ;
+}
+.stay{
+  color: blueviolet;
+}
+
+.name{
+  color: blueviolet
+}
+input{
+  background-color: rgb(226, 208, 43);
+}
+select{
+  background-color: rgb(21, 207, 198);
+}
+textarea{
+  background-color: rgb(218, 2, 171);
+}
+
+div[class^="box"] {
+  color: blue;
+}
+
+

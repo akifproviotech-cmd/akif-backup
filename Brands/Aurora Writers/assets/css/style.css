@@ -1,0 +1,656 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+html,
+body {
+  overflow-x: hidden !important;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+html {
+  scroll-behavior: smooth !important;
+}
+
+:root {
+  --primary-col: #ff9900;
+  
+}
+
+li,
+ul {
+  list-style: none;
+}
+
+a:active,
+a:focus,
+a:hover,
+button:active {
+  text-decoration: none;
+  outline: 0;
+  color: var(--thm-color);
+}
+
+a {
+  color: var(--black-col);
+}
+
+a:hover {
+  transition: all 0.5s;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin: 0;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+h4 {
+  font-size: 24px;
+}
+
+p {
+  font-size: 16px;
+}
+
+section {
+  padding: 50px 0;
+  position: relative;
+  clear: both;
+  scroll-behavior: smooth !important;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 50px 10px 20px;
+  font-family: "Work Sans", sans-serif;
+  position: relative;
+  border-radius: 50px;
+  border: 2px solid transparent !important;
+  text-transform: uppercase;
+  font-size: 14px !important;
+  &:hover > .icon {
+    animation: vibration 0.1s linear 2;
+  }
+  .icon {
+    position: absolute;
+    padding: 9px 13px;
+    border-radius: 30px;
+    right: 3px;
+    top: 1px;
+    color: black;
+    background-color: white;
+  }
+}
+
+@keyframes vibration {
+  0% {
+    transform: translate(1px, 1px) rotate(0deg);
+  }
+  25% {
+    transform: translate(-1px, 0px) rotate(-0.5deg);
+  }
+  50% {
+    transform: translate(-1px, 1px) rotate(0.5deg);
+  }
+  75% {
+    transform: translate(1px, 0px) rotate(-0.5deg);
+  }
+  100% {
+    transform: translate(1px, -1px) rotate(0deg);
+  }
+}
+
+/* 2. Apply the Animation on Hover */
+.vibrate-button:hover {
+  background-color: #e64a19; /* Darker color on hover */
+
+  /* Apply the animation */
+}
+
+.text-primary {
+  color: var(--primary-col);
+}
+
+.bg-primary {
+  background-color: var(--primary-col) !important;
+}
+
+.text-primary {
+  color: var(--primary-col) !important;
+}
+
+.bg-dark {
+  background-color: #231f20 !important;
+}
+
+.btn-primary {
+  background-color: var(--primary-col) !important;
+  &:hover {
+    box-shadow: var(--primary-col) 0px 0px 24px;
+    color: black;
+  }
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border-color: white !important;
+  overflow: hidden;
+  z-index: 3;
+  &::before {
+    content: "";
+    background-color: white;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    transform: scaleX(0);
+    transition: transform 0.4s ease-out;
+    transform-origin: left;
+  }
+  &:hover {
+    .text {
+      color: black !important;
+      position: relative;
+      z-index: 2;
+    }
+    .icon {
+      background-color: var(--primary-col);
+    }
+    animation: btn-slide 2s linear;
+    &::before {
+      transform: scaleX(1);
+    }
+  }
+}
+
+/* @keyframes btn-slide {
+  from {
+    &::before {
+      left: 200px;
+    }
+  }
+  to {
+    &::before {
+      left: 0px;
+    }
+  }
+} */
+
+.error {
+  color: red;
+}
+
+.navbar {
+  background-color: transparent;
+  width: 100% !important;
+  transition: all 0.5s linear;
+  background: transparent;
+  position: absolute;
+  top: 0px;
+  z-index: 9;
+  .navbar-brand {
+    width: 280px;
+  }
+  .link,
+  .nav-link {
+    font-size: 15px;
+    color: white !important;
+    text-decoration: none;
+    font-weight: bold;
+    &:hover {
+      opacity: 0.6 !important;
+    }
+  }
+  .dropdown-menu {
+    background: white !important;
+    a {
+      color: black !important;
+      background-color: transparent !important;
+    }
+  }
+}
+
+.navbar .btn {
+  min-width: fit-content !important;
+}
+
+.scrolled {
+  background-color: rgba(40, 40, 40, 0.9) !important;
+  animation: navChange;
+}
+
+.nav-item {
+  color: var(--secondary-col-rgba) !important;
+  transition: all 0.3s ease 0s, left 0.3s ease 0s;
+  min-width: fit-content;
+}
+
+.navbar-toggler {
+  box-shadow: none !important;
+  outline: none !important;
+  border: none !important;
+}
+
+.navbar-bg-dark {
+  background-color: rgb(78, 78, 78) !important;
+}
+
+.hero-section {
+  padding-top: 130px !important;
+  position: relative;
+  min-height: 90svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .bg-video {
+    top: 0px;
+    left: 0px;
+    position: absolute;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.about-hero {
+  background: url(/assets/images/about-us-bg.webp) no-repeat;
+  background-size: cover;
+  position: relative;
+  min-height: 500px;
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: #00000080;
+  }
+}
+
+.mission-section {
+  background: #262b35;
+  padding-bottom: 150px !important;
+  margin-bottom: 50px;
+  .container {
+    position: relative;
+  }
+
+  .mission-box {
+    background-image: linear-gradient(to right top, #22A5F2, #284155);
+    height: 100%;
+    padding: 30px;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+  }
+
+  .mission-counters {
+    background-color: white;
+    padding: 20px;
+    position: absolute;
+    bottom: -200px;
+  }
+
+  .mission-counter {
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+  }
+}
+
+.counter-section {
+  .counter-box {
+    text-align: center;
+  }
+}
+
+.service-section {
+  position: relative;
+  overflow: hidden;
+  padding: 0px;
+
+  .service-box {
+    text-decoration: none !important;
+    position: relative;
+    z-index: 2;
+    height: 35svh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+    text-align: center;
+    color: white;
+    transition: all 0.2s linear;
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.438);
+    }
+  }
+  .bg-service,
+  .service-banner {
+    /* opacity: 0; */
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+  .service-banner {
+    opacity: 1;
+  }
+}
+
+.service-box:hover ~ .bg-service {
+  opacity: 1;
+}
+
+/* SERVICE BOX */
+
+/* Style for the main service banner */
+.service-banner {
+  /* Set a fixed height for the banner */
+  height: 300px;
+  background-size: cover;
+  background-position: center center;
+  /* Add a smooth transition for the background image change */
+  transition: background-image 0.5s ease-in-out;
+}
+
+/* Hide the initial img element inside the banner, 
+   as we will use the background-image CSS property */
+.service-banner img {
+  display: none;
+}
+
+/* Optional: Hide the images within the service-items */
+.service-item .bg-service img {
+  opacity: 0;
+  /* You may want to hide these images visually if they are just placeholders */
+}
+
+.step-section {
+  .step-box {
+    padding: 80px 0px;
+  }
+  .step-1 {
+    background: url(/assets/images/step1-bg.png) no-repeat;
+    background-size: contain;
+  }
+  .step-2 {
+    background: url(/assets/images/step2-bg.png) no-repeat;
+    background-size: contain;
+    background-position: right;
+  }
+  .step-3 {
+    background: url(/assets/images/step3-bg.png) no-repeat;
+    background-size: contain;
+  }
+  .step-4 {
+    background: url(/assets/images/step4-bg.png) no-repeat;
+    background-size: contain;
+    background-position: right;
+  }
+  .step-5 {
+    background: url(/assets/images/step3-bg.png) no-repeat;
+    background-size: contain;
+  }
+  .step-6 {
+    background: url(/assets/images/step4-bg.png) no-repeat;
+    background-size: contain;
+    background-position: right;
+  }
+  .step-7 {
+    background: url(/assets/images/step5-bg.png) no-repeat;
+    background-size: contain;
+  }
+}
+
+.brand-section {
+  .brandSwiper {
+    .swiper-wrapper {
+      display: f;
+      align-items: center;
+    }
+    img {
+      width: 120px !important;
+      object-fit: contain;
+    }
+  }
+}
+
+.portfolio-section {
+  .nav {
+    border: none !important;
+  }
+  .nav-item {
+    border: none !important;
+  }
+  .nav-link {
+    color: rgb(121, 121, 121) !important;
+    text-decoration: underline;
+    border: none !important;
+    &:hover {
+      color: black !important;
+    }
+  }
+  .active {
+    border: none !important;
+    color: black !important;
+  }
+}
+
+.testimonial-section {
+  .undertext {
+    color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: grey;
+  }
+
+  .profile {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--primary-col);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  h3 {
+    display: inline-block;
+    background: linear-gradient(
+      to right,
+      #5cc088,
+      #50c28d,
+      #83b879,
+      #c9a95e,
+      #dda556
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0px !important;
+  }
+}
+
+.contact-section {
+  background: url(/assets/images/cta-footer.jpg) no-repeat;
+  background-size: cover;
+}
+.contact-form {
+  background-color: #00000080;
+  padding: 32px 48px;
+  .form-control {
+    padding: 15px 20px;
+    font-size: 14px;
+    color: #828282;
+    margin-bottom: 20px;
+  }
+  .btn {
+    border-radius: 0px !important;
+    width: 100%;
+    padding: 10px 20px;
+  }
+}
+
+.faq-section {
+  .accordion {
+    background: white;
+    .accordion-item {
+      background-color: white !important;
+      border: none !important;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+      margin-bottom: 20px;
+    }
+    .accordion-button {
+      background-color: white;
+      box-shadow: none !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+      color: var(--primary-col) !important;
+    }
+  }
+}
+
+.publish-brand {
+  .brandSwiper {
+    .swiper-wrapper {
+      text-align: center;
+    }
+    img {
+      width: 100px;
+      height: 100px;
+      
+    }
+  }  
+}
+
+footer {
+  background-color: #262b35;
+  color: white;
+  padding: 0;
+  li {
+    margin-bottom: 5px;
+  }
+  .footer-link {
+    position: relative;
+    text-decoration: none;
+  }
+
+  .footer-link::before {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: auto;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-col);
+    transition: width 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .footer-link:hover::before {
+      width: 100%;
+    }
+  }
+}
+
+.generic-modal {
+  display: none;
+  width: 500px;
+  .form-control {
+    margin-bottom: 15px;
+  }
+  .btn-primary {
+    text-align: center;
+  }
+}
+
+textarea {
+  height: 100px;
+}
+
+.contact-info {
+  box-shadow: 0 0 15px rgba(0, 0, 0, .08);
+  .info-link {
+    display: flex;
+    padding: 40px 20px;
+    gap: 20px;
+    text-decoration: none;
+
+    i {
+      font-size: 26px;
+      color: var(--primary-col);
+      border-right: 1px solid #c0bbbb;
+      padding-right: 20px;
+    }
+  }
+}
+
+.contact-box {
+  .form-control {
+    margin-bottom: 15px;
+    border: none !important;
+    border-radius: 0px;
+    background-color: transparent;
+    padding: 20px 0px;
+    border-bottom: 1px solid #231f20 !important;
+  }
+  .btn-primary {
+    padding: 12px 30px;
+    border-radius: 4px;
+    background-color: #231f20 !important;
+    color: white !important;
+    box-shadow: none !important;
+  }
+}

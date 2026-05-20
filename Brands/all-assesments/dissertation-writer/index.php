@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8">
+<title>Expert Dissertation Consultants | Dissertation Help Centre UK</title>
+
+    <?php include_once("../includes/meta.php"); ?>
+</head>
+<body>
+<div class="AAH-web-wrapper">
+    <?php include_once("../includes/header.php"); ?>
+
+    <div class="full-width-banner " id="fullWidthBanner">
+		<div class="container">
+			<div class="banner-headline">
+				<div class="row">
+					<div class="col-md-7">
+						<h1 class="banner-title">Collaborate with Elite PhD Dissertation Consultants</h1>
+						<h3 class="banner-title-slogan">Secure premier research support and scholarly mentorship at Dissertation Help Centre. Elevate your doctoral thesis to the highest academic standards.</h3>
+						<div class="clearfix"></div>
+
+						<div class="aah-banner-stats">
+							<div class="row">
+								<div class="col-xs-6 text-center">
+									<div class="banner-stats-title">98.2%</div>
+									<div class="banner-stats-text">Orders Arrive Timely</div>
+								</div>
+								<div class="col-xs-6 text-center">
+									<div class="banner-stats-title">9/10</div>
+									<div class="banner-stats-text">Report Better Grades</div>
+								</div>
+							</div>
+						</div>
+						<div class="clearfix"></div>
+
+						<div class="aah-banner-reviews hidden-xs">
+							<div class="row">
+								<div class="col-md-6 border-right">
+									<div class="reviews-list-item" onclick="goToByReviews('aah-spr-reviews_tab_1');">
+										<div class="star-area">
+											<p class="m-b-0"><span class="aah-logo"></span> Client Reviews</p>
+											<span class="aah-star"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></span>
+										</div>
+										<div class="number">4.9</div>
+									</div>
+								</div>
+
+								<div class="col-md-6">
+									<div class="reviews-list-item" onclick="goToByReviews('aah-spr-reviews_tab_3');">
+										<div class="star-area">
+											<p class="m-b-0"><span class="site-logo"></span> Sitejabber</p>
+											<div class="aah-spr-sitejabber_star"></div>
+										</div>
+										<div class="number">4.2</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-5">
+						<div class="aah-banner-form-wrapper">
+							<h2 class="form-title text-center m-t-0">Consult a PhD Expert</h2>
+							<?php include "../includes/form.php" ?>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+
+    <div class="main thirdlevel">
+        <div class="page-breadcrumb">
+            <div class="container-fluid">
+                <ol class="breadcrumb bcm" itemscope itemtype="https://schema.org/BreadcrumbList">
+                    <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <a itemprop="item" href="/"><span itemprop="name">Home</span></a>
+                        <meta itemprop="position" content="1" />
+                    </li>
+                                        <li class="breadcrumb-item active" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <span itemprop="name">Dissertation Writer</span>
+                        <meta itemprop="position" content="2" />
+                    </li>
+                                    </ol>
+            </div>
+        </div>
+
+	   <div class="content-section-white p-t-0">
+    <!-- Choose Writers Section -->
+    <div class="choose-writer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-md-offset-2">
+                    <h2 class="page-title text-center">Why students order last minute assistance with assignments from us</h2>
+                    <p class="textCommon text-center">You have the flexibility to chose an assignment expert that suits your budget and quality parameters. We have more than 2000 PhD experts available to assist with assignments.</p>
+                </div>
+                <div class="col-md-12">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <ul class="landing-writing-service-list">
+                                <li class="landing-writing-service-list-item1">
+                                    <h4>Order Preview Before Final Work</h4>
+                                    <p>You get a preview before making final payment.</p>
+                                </li>
+                                <li class="landing-writing-service-list-item2">
+                                    <h4>Pay Using different channels</h4>
+                                    <p>You can pay using multiple secure channels, such as PayPal or Credit Cards.</p>
+                                </li>
+                                <li class="landing-writing-service-list-item3">
+                                    <h4>Plagiarism Free Work Guaranteed</h4>
+                                    <p>We sent unique content with no plagiarism.</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4 hidden-xs">
+                            <div class="writers-image">
+                                <img src="/assets/images/featured-image1.jpg" class="img-responsive" width="320px" alt="Dissertation Help Centre Unique Features">
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <ul class="landing-writing-service-list">
+                                <li class="landing-writing-service-list-item4">
+                                    <h4>Ping Us On Live Chat</h4>
+                                    <p>You can talk to us anytime around the clock. We are up for the support.</p> 
+                                </li>
+                                <li class="landing-writing-service-list-item5">
+                                    <h4>Choose Your Own Expert</h4>
+                                    <p>We let you chose from the pool of 2000 PhDs tutors.</p>
+                                </li>
+                                <li class="landing-writing-service-list-item6">
+                                    <h4>Go Mobile</h4>
+                                    <p>You do not need to be on laptop all the time, our mobile interface is great to use.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-4 col-sm-offset-4 text-center">
+                            <a href="/features/" class="btn btn-secondary btn-bg-red">View all Features <i class="fa fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Choose Writers Section -->
+</div>
+
+
+<?php include "../includes/testimonial.php" ?>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+<?php include_once("../includes/footer.php"); ?>
+</div>
+<?php include_once("../includes/scripts.php"); ?>
+</body>
+</html>
+
+

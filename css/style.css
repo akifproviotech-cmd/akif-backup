@@ -1,0 +1,165 @@
+p {
+    width: 100px;
+    height: 50px;
+    padding: 20px;
+    border: 1px solid;
+}
+article p :first-of-type {
+    color: red;
+    font-size: 1.5em;
+}
+.feature {
+    button {
+        color: blue;
+           }
+.link {
+        color: red;
+      }
+.text {
+    font-size: 1.3em;
+      }
+}
+button {
+    color: red;
+       }
+button {
+    color: blue;
+       }
+branding {
+    color: blue;
+         }
+button {
+    color: red;
+       }         
+.my-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    background: pink;
+    font: inherit;
+    text-align: center;
+           } 
+h1 {
+    color: b71540;
+   } 
+p {
+    font-size: 24px;
+    line-height: 1.5;
+   }
+.my-element {
+    display: inline;
+            }
+.container {
+    display: flex;
+           }
+.container {
+    display: grid;
+           }
+.my-element {
+    max-width: 150px;
+    max-height: 100px;
+            }
+.card {
+    --base-size: 1em;
+      }
+.wrapping {
+    max-width: 400px;
+    margin: 0 auto;
+          }
+p::first-letter {
+    color: blue;
+    float: left;
+    font-size: 2.6em;
+    font-weight: bold;
+    line-height: 1;
+    margin-inline-end: 0.2em;
+                 }
+button:focus {
+    outline: none;
+             }
+.my-element {
+    border: 1px solid red;
+            }
+.my-element {
+    box-shadow: 5px 5px 20px 5px #000;
+            }
+a:focus {
+    outline: 2px solid slateblue;
+        }
+.my-element {
+    background: rgb (232 240 254 / 0.4);
+            }
+.my-element .child {
+    position: relative;
+    z-index: -1;
+                   } 
+#anchor {
+    anchor-name: --my-anchor;
+        }
+#positionedElement {
+    position: absolute;
+    position-anchor: --my-anchor;
+    position-area: end;
+                   }
+[popover] {
+    /* Don't do this! All popovers will be visible.  */
+    display: grid;
+        }
+[popover]:popover-open {
+    /*  This will only affect open popovers. */
+    display: grid;
+}      
+.post :is(h1, h2, h3) {
+    line-height: 1.2;
+}
+.my-element {
+    width: 60px;
+    height: 60px;
+    background: blue;
+    clip-path: circle(50%);
+            }
+.my-element {
+    background: linear-gradient(black, white );
+            }
+@keyframes my-animation {
+from {
+      transform: translateY(20px);
+  } 
+to   {transform: translate(0px); 
+  }           
+}
+.my-element {
+    filter: blur(0.2em);
+}
+.my-element {
+    mix-blend-mode: multiply;
+}
+li {
+    display: list-item;
+}
+a::after {
+    content: "(S" counter(section) "P" counter(paragraph) "N" counter(name)  ")";
+    font-size: small;
+    vertical-align: super;
+}
+.my-element {
+    background-color: red;
+}
+/* // Fallback for browsers that don't support this API: */
+p {
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+@font-face {
+  font-family: "Trickster";
+  src:
+    local("Trickster"),
+    url("trickster-COLRv1.otf") format("opentype") tech(color-COLRv1),
+    url("trickster-outline.otf") format("opentype"),
+    url("trickster-outline.woff") format("woff")
+}
+.my-container-element {
+  container-type: inline-size;
+  
+}

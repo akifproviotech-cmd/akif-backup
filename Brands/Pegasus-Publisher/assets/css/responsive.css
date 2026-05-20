@@ -1,0 +1,97 @@
+@media only screen and (max-width: 1400px) {
+  .navbar-brand img {
+    width: 80px !important;
+  }
+
+  h1 {
+    font-size: 40px !important;
+  }
+
+  h2 {
+    font-size: 32px !important;
+  }
+
+  h3 {
+    font-size: 22px !important;
+  }
+  h4 {
+    font-size: 20px !important;
+  }
+  h5 {
+    font-size: 18px !important;
+  }
+  h6 {
+    font-size: 16px !important;
+  }
+  p,
+  li,
+  a,
+  input,
+  label,
+  button,
+  textarea,
+  select {
+    font-size: 12px !important;
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+}
+
+@media only screen and (max-width: 992px) {
+  .step-box {
+    width: 100% !important;
+    &::before {
+      width: 10px !important;
+      height: 18px !important;
+      top: -18px !important;
+    }
+  }
+  .navbar-nav {
+    margin-top: 20px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  h1 {
+    font-size: 32px !important;
+  }
+
+  h2 {
+    font-size: 22px !important;
+  }
+
+  h3 {
+    font-size: 20px !important;
+  }
+  h4 {
+    font-size: 18px !important;
+  }
+  h5 {
+    font-size: 16px !important;
+  }
+  h6 {
+    font-size: 14px !important;
+  }
+  p,
+  li,
+  a,
+  input,
+  label,
+  button,
+  textarea,
+  select {
+    font-size: 12px !important;
+  }
+
+  .choose-section {
+    background-image: none !important;
+  }
+
+  .home-about {
+    background-image: none !important;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+}

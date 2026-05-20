@@ -1,0 +1,90 @@
+@media only screen and (max-width: 1600px) {
+  .navbar {
+  }
+}
+
+@media only screen and (max-width: 1400px) {
+  .btn-primary,
+  .btn-secondary,
+  form .btn-primary {
+    font-size: 14px !important;
+    padding: 15px 65px 15px 20px !important;
+    &::after {
+      width: 35px !important;
+      height: 35px !important;
+    }
+  }
+  .cta-sec {
+    .cta-img {
+      width: 100% !important;
+    }
+  }
+  .bg-light {
+    .bg-light-img {
+      width: 100% !important;
+    }
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  h2 {
+    font-size: 30px !important;
+    padding: 10px !important;
+  }
+  h3 {
+    font-size: 20px !important;
+  }
+  p,
+  a,
+  .btn,
+  input,
+  textarea,
+  .navlinks {
+    font-size: 12px !important;
+  }
+  .bookcard,
+  .sec-3 {
+    .bookcard img {
+      width: 150px !important;
+    }
+  }
+  .btn {
+    padding: 12px 65px 12px 20px !important;
+    &::after {
+      width: 30px !important;
+      height: 30px !important;
+    }
+    .cta-img {
+      margin: 20px !important;
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .btns {
+    margin: 20px !important;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+}
+.btns {
+  width: 150% !important;
+}
+
+@media only screen and (max-width: 576px) {
+  .nav-pills {
+    justify-content: center !important;
+  }
+  .col-7 {
+    text-align: center !important;
+  }
+  *,
+  ::after,
+  ::before {
+    text-align: center !important;
+      margin: 0px auto !important;
+      padding: 5px !important;
+  }
+  
+}

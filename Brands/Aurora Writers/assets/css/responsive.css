@@ -1,0 +1,88 @@
+@media only screen and (max-width: 1600px) {
+    
+}
+
+@media only screen and (max-width: 1400px) {
+    h1 {
+        font-size: 48px !important;
+    }
+    h2 {
+        font-size: 32px !important;
+    }
+    h3 {
+         font-size: 22px !important;
+    }
+    h4 {
+        font-size: 20px !important;
+    }
+    h5 {
+        font-size: 16px;
+    }
+    h6 {
+        font-size: 14px;
+    }
+    p, li, a, .nav-link, .footer-link, .form-control, .btn {
+        font-size: 12px !important;
+    }
+    .btn {
+        padding: 10px 40px 10px 10px;
+        font-size: 10px !important;
+        .icon {
+            padding: 9px 11px;
+        }
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+    .navbar {
+        background-color: white;
+        color: black;
+        .nav-link, .link {
+            color: black !important;
+            text-align: center;
+        }
+        .btns {
+            justify-content: center;
+        }
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    h1 {
+        font-size: 30px !important;
+    }
+    section {
+        padding: 30px 0px;
+    }
+
+    .service-box {
+        height: 13svh !important;
+    }
+    .step-1, .step-2, .step-3, .step-4, .step-5, .step-6, .step-7 {
+         background: none !important;
+    }
+    .step-box {
+        padding: 20px 0px !important;
+    }
+    .faq-section {
+        .accordion-button {
+            font-size: 14px !important;
+        }
+
+        .accordion-body {
+            font-size: 14px !important;
+        }
+    }
+    .form-control {
+        padding: 12px 20px !important;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    
+}
+
+@media only screen and (max-width: 576px) {
+    
+}
+

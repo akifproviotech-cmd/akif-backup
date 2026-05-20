@@ -1,0 +1,1361 @@
+html,
+body {
+  overflow-x: hidden !important;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+:root {
+  --primary-col: ;
+  --secondary-col: ;
+}
+
+li,
+ul {
+  list-style: none;
+}
+
+a:active,
+a:focus,
+a:hover,
+button:active {
+  text-decoration: none;
+  outline: 0;
+  color: var(--thm-color);
+}
+
+a {
+  color: var(--black-col);
+}
+
+a:hover {
+  transition: all 0.5s;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin: 0;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 26px;
+}
+
+h4 {
+  font-size: 24px;
+}
+
+p {
+  font-size: 16px;
+}
+
+section {
+  padding: 50px 0;
+  position: relative;
+  clear: both;
+  scroll-behavior: smooth !important;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btns {
+  display: flex;
+  justify-content: start;
+  gap: 20px;
+}
+
+.btn {
+}
+
+.btn-primary {
+}
+
+.text-primary {
+  color: var(--primary-col) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-col) !important;
+}
+
+.text-secondary {
+  color: var(--secondary-col) !important;
+}
+
+.bg-secondary {
+  background-color: var(--secondary-col) !important;
+}
+
+.btn-secondary {
+}
+
+.error {
+  color: red;
+}
+
+.navbar {
+  background-color: transparent;
+  width: 100% !important;
+  transition: all 0.5s linear;
+}
+
+.hero-section {
+  padding-top: 130px !important;
+}
+
+.navbar .btn {
+  min-width: fit-content !important;
+}
+
+.scrolled {
+  background-color: rgba(40, 40, 40, 0.9) !important;
+  animation: navChange;
+}
+
+.nav-item {
+  color: var(--secondary-col-rgba) !important;
+  transition:
+    all 0.3s ease 0s,
+    left 0.3s ease 0s;
+  min-width: fit-content;
+}
+
+.navbar-toggler {
+  box-shadow: none !important;
+  outline: none !important;
+  border: none !important;
+}
+
+.navbar-bg-dark {
+  background-color: rgb(78, 78, 78) !important;
+}
+
+.generic-modal button.is-close-btn {
+  position: absolute !important;
+  right: 15px !important;
+  top: 15px !important;
+  width: 50px;
+  height: 50px;
+  line-height: 16px;
+  border-radius: 100%;
+  outline: 0;
+  box-shadow: none;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 1;
+  padding: 5px;
+  font-size: 18px !important;
+  background-color: transparent !important;
+  color: #000 !important;
+  font-weight: bold;
+}
+
+.generic-modal {
+  width: 50%;
+  background: var(--primary-light);
+  border-radius: 0;
+  border: none;
+  color: black;
+  padding: 0px;
+  position: relative;
+  z-index: 1;
+
+  .form-control {
+    margin-bottom: 10px;
+    border-radius: 20px;
+    padding: 10px;
+    border: solid 1px #a6a6a6;
+  }
+
+  label {
+    margin-bottom: 10px;
+
+    a {
+      color: var(--dark-blue) !important;
+    }
+  }
+}
+
+.generic-modal .form-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px !important;
+  align-items: center;
+  width: 100% !important;
+}
+
+.generic-modal .form-wrapper input,
+.generic-modal .form-wrapper textarea,
+.generic-modal .form-wrapper select {
+  min-width: 350px !important;
+  height: 40px !important;
+  color: black !important;
+  background-color: white !important;
+  border: 1px solid #e2e2e2 !important;
+  outline: none;
+  padding: 8px;
+  border-radius: 50px !important;
+  margin: 0px;
+}
+
+.generic-modal input::placeholder,
+.generic-modal textarea::placeholder {
+  color: black;
+}
+
+.generic-modal p {
+  font-size: 14px;
+}
+
+.generic-modal .btns {
+  justify-content: center !important;
+}
+
+.generic-modal .btn-primary,
+.generic-modal .btn {
+  border-radius: 50px !important;
+  padding: auto 40px !important;
+}
+
+#dialog-content {
+  display: none;
+}
+
+.cont {
+  background: url(/assets/images/bg_lines.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(45, 41, 85);
+  color: white;
+  padding: 80px;
+}
+
+.cpn {
+  text-align: center;
+}
+.lgs {
+  display: flex;
+}
+.form-box {
+  input {
+    padding: 3%;
+    gap: 10px;
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin: 10px;
+  }
+  button {
+    background-color: #0f335e;
+    display: inline-block;
+    border-radius: 5px;
+    width: 30%;
+    font-family: inherit;
+    text-align: center;
+    font-weight: 500;
+    font-size: 15px;
+    padding-left: 25px;
+    padding-right: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+  }
+}
+.form-group {
+  display: flex;
+}
+.form-text {
+  padding: 20px;
+  height: 120px;
+  gap: 10px;
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid #cecfdf;
+}
+
+.hero {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* left-right center */
+  align-items: center; /* top-bottom center */
+  background: #cdced8; /* image jaisa bg */
+  position: relative;
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0b2c5f;
+}
+
+.hero-content p {
+  margin: 15px 0 25px;
+  color: #5c6f8c;
+}
+
+.btn {
+  background-color: #0f335e;
+  color: white;
+  border-radius: 5px;
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background-color: #0f335e !important;
+  color: white !important;
+}
+
+.home-hero {
+  background-image: url(../images/banner.webp);
+}
+
+.hero-section {
+  min-height: 100svh;
+  color: white;
+
+  h1 {
+    font-size: 40px !important;
+  }
+}
+
+/* ---- reset ---- */
+body {
+  margin: 0;
+  font:
+    normal 75% Arial,
+    Helvetica,
+    sans-serif;
+}
+canvas {
+  display: block;
+  vertical-align: bottom;
+} /* ---- particles.js container ---- */
+#particles-js {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
+} /* ---- stats.js ---- */
+.count-particles {
+  position: absolute;
+  top: 48px;
+  left: 0;
+  width: 80px;
+  color: #13e8e9;
+  font-size: 0.8em;
+  text-align: left;
+  text-indent: 4px;
+  line-height: 14px;
+  padding-bottom: 2px;
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: bold;
+}
+.js-count-particles {
+  font-size: 1.1em;
+}
+#stats,
+.count-particles {
+  -webkit-user-select: none;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+#stats {
+  border-radius: 3px 3px 0 0;
+  overflow: hidden;
+}
+.count-particles {
+  border-radius: 0 0 3px 3px;
+}
+
+.my-testimonials {
+  background: #000;
+  font-family:
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 14px;
+  color: #fdfcfc;
+  margin: 0;
+  padding: 0;
+}
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #c78407;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.test-box {
+  display: flex;
+}
+
+.small {
+  max-width: 10%;
+}
+
+
+
+.ors {
+  color: rgb(22, 21, 21);
+  justify-content: center;
+  text-align: center;
+}
+.img-box {
+  background-color: #347ce7;
+  border-radius: 50%;
+  max-width: 20%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.dbp {
+  color: rgb(8, 8, 8);
+  text-align: center;
+  padding: 40px;
+}
+
+.client-box {
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+}
+
+.client-img1 {
+  background-color: #0dac69;
+  border-radius: 0px 50% 50% 50%;
+  width: 80px;
+  height: 80px;
+  padding: 10px;
+}
+.client-img2 {
+  background-color: rgb(77, 21, 209);
+  border-radius: 0px 50% 50% 50%;
+  width: 80px;
+  height: 80px;
+  padding: 10px;
+}
+.client-img3 {
+  background-color: orangered;
+  border-radius: 0px 50% 50% 50%;
+  width: 80px;
+  height: 80px;
+  padding: 10px;
+}
+
+.our {
+  text-align: center;
+}
+
+.divine-text {
+  text-align: center;
+}
+.number {
+  background-color: #4792e3;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  font-size: 15px;
+  text-align: center;
+  border-radius: 100%;
+  color: #ffffff;
+  margin-bottom: 20px;
+  display: inline-block;
+  font-weight: 600;
+}
+
+
+
+
+
+
+
+
+.nsay {
+    background-color: #f8fbff; /* Light bluish background */
+    padding: 80px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading Styling */
+.nsay h2 {
+    color: #10375c; /* Navy Blue */
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+/* Paragraph Styling */
+.nsay p {
+    color: #5b6e83;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Button Styling (Bootstrap Override) */
+.nsay .btn-primary {
+    background-color: #10375c !important;
+    border: none !important;
+    padding: 12px 30px !important;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.nsay .btn-primary:hover {
+    background-color: #0a2642 !important;
+    box-shadow: 0 4px 12px rgba(16, 55, 92, 0.2);
+}
+
+/* --- Decorative Elements (Shapes) --- */
+
+/* Left Side Blue Arc */
+.nsay::before {
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: 10%;
+    width: 100px;
+    height: 100px;
+    border: 1px solid #e0e6ed;
+    border-radius: 50%;
+    /* Creating the blue semi-circle inside */
+    background: radial-gradient(circle at 50% 10%, #00aeef 30%, transparent 32%);
+}
+
+/* Right Side Yellow Quarter */
+.nsay::after {
+    content: '';
+    position: absolute;
+    top: 30px;
+    right: 10%;
+    width: 80px;
+    height: 80px;
+    border: 1px solid #e0e6ed;
+    border-radius: 50%;
+    /* Creating the yellow quarter circle */
+    background: conic-gradient(from 180deg at 50% 50%, #ffc107 90deg, transparent 0deg);
+}
+
+/* Plus Icon (Bottom Right) */
+.nsay .container::after {
+    content: '+';
+    position: absolute;
+    bottom: -10px;
+    right: 25%;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #e0e6ed;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #10375c;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Zigzag Line Placeholder (Bottom Left) */
+.nsay .container::before {
+    content: '^^^^'; /* Simple representation */
+    position: absolute;
+    bottom: 0;
+    left: 20%;
+    color: #10375c;
+    font-family: cursive;
+    font-size: 30px;
+    letter-spacing: -3px;
+    opacity: 0.4;
+    transform: rotate(-10deg);
+}
+
+
+
+
+.publish-card {
+    display: flex;
+    max-width: 800px;
+    background-color: #f8f9fa; /* Light grey background */
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+    align-items: stretch;
+}
+
+/* Left Content Styling */
+.content-side {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.content-side h2 {
+    color: #003366; /* Dark blue color */
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.content-side p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.read-more {
+    color: #003366;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Right Image Styling with Slant */
+.image-side {
+    flex: 1;
+    position: relative;
+    /* Yeh line slant effect banati hai */
+    clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.image-side img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Image ko stretch hone se bachata hai */
+}
+
+/* Responsive: Mobile par upar neeche dikhega */
+@media (max-width: 600px) {
+    .publish-card {
+        flex-direction: column;
+    }
+    .image-side {
+        clip-path: none; /* Mobile par slant khatam */
+        height: 200px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.pricing-card {
+    background: #fff;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+.card-header {
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 1px dashed #e0e0e0;
+}
+
+.card-header h3 {
+    color: #1a3a5f;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #1a3a5f;
+}
+
+.price span {
+    font-size: 1.5rem;
+    vertical-align: super;
+}
+
+.card-body {
+    padding: 25px;
+    max-height: 300px; /* Scrollbar dikhane ke liye */
+    overflow-y: auto;
+}
+
+/* Custom Scrollbar */
+.card-body::-webkit-scrollbar {
+    width: 8px;
+}
+.card-body::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.feature-group h4 {
+    color: #5e62a1;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.feature-group ul {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-group ul li {
+    color: #6b7280;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+
+/* Blue checkmark icon */
+.feature-group ul li::before {
+    content: '✔';
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    background: #4a90e2;
+    color: white;
+    font-size: 10px;
+    text-align: center;
+    line-height: 18px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.card-footer {
+    padding: 20px;
+    text-align: center;
+}
+
+.quote-btn {
+    background-color: #11325d;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.quote-btn:hover {
+    background-color: #1a4a8a;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.comparison-btn {
+
+  /* Styling */
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-family: 'Arial', sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+  cursor: pointer;
+
+  /* Blue Glow Shadow - Jo image mein dikh rahi hai */
+  box-shadow: 0 0 25px rgba(100, 149, 237, 0.4); 
+  
+  transition: all 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card {
+  text-align: center;
+  max-width: 450px;
+  padding: 20px;
+}
+
+.icon-container {
+  background-color: #4a90e2; /* Blue color from image */
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px auto;
+}
+
+.icon-container i {
+  color: white;
+  font-size: 40px;
+}
+
+.title {
+  color: #003366; /* Dark blue color */
+  font-size: 24px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.description {
+  color: #555;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.features-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+.icon-box {
+    width: 80px;
+    height: 80px;
+    border-radius: 50px 50px 50px 0; /* Creates the leaf-like shape */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 35px;
+    margin-right: 25px;
+    flex-shrink: 0; /* Prevents icon from shrinking */
+}
+
+/* Specific colors for icons */
+.green { background-color: #00bfa5; }
+.purple { background-color: #6200ea; }
+.orange { background-color: #ff6d00; }
+
+.text-content h3 {
+    margin: 0 0 10px 0;
+    color: #0d47a1;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.text-content p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .feature-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .icon-box {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.custom-features-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+.custom-feature-block {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+/* Unique Icon Shape Styles */
+.custom-icon-shape {
+    min-width: 80px;
+    height: 80px;
+    border-radius: 50% 50% 50% 0; /* Leaf shape */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 25px;
+    color: white;
+    font-size: 30px;
+    flex-shrink: 0; /* Prevents icon from shrinking */
+}
+
+/* Unique Color Classes */
+.teal-shape { background-color: #1cc29f; }
+.purple-shape { background-color: #6a1cf2; }
+.orange-shape { background-color: #ff7043; }
+
+/* Unique Text Styles */
+.custom-heading {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #1a3a5f; /* Dark Blue Heading */
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.custom-paragraph {
+    line-height: 1.6;
+    color: #667c94; /* Greyish blue text */
+    font-size: 15px;
+    margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .custom-feature-block {
+        flex-direction: column;
+        text-align: center;
+    }
+    .custom-icon-shape {
+        margin: 0 auto 15px auto;
+        border-radius: 50%; /* Back to circle on mobile */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.logo-container {
+  font-family: Arial, sans-serif; /* Aap apni pasand ka font use kar sakte hain */
+  font-weight: bold;
+  font-size: 40px; /* Logo ka size adjust karne ke liye */
+  display: flex;
+  align-items: center;
+}
+
+.light-blue {
+  color: #5599dd; /* Divine aur publishers ke liye light blue color */
+}
+
+.dark-blue {
+  color: #1a3a5a; /* Book ke liye dark blue color */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

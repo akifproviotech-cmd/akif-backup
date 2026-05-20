@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 24.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="73.4px" height="68px" viewBox="0 0 73.4 68" style="enable-background:new 0 0 73.4 68;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#6D6E71;stroke-width:1.7889;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st1{fill:none;stroke:#6D6E71;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st2{fill:none;stroke:#6D6E71;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+</style>
+<line class="st0" x1="39.9" y1="22.4" x2="13" y2="22.4"/>
+<line class="st0" x1="32.4" y1="32.4" x2="13" y2="32.4"/>
+<line class="st0" x1="24.6" y1="42.4" x2="13" y2="42.4"/>
+<line class="st0" x1="21.3" y1="52.4" x2="13" y2="52.4"/>
+<polyline class="st1" points="14.3,1.6 14.3,14.4 1.5,14.4 "/>
+<g>
+	
+		<rect x="46.4" y="3.6" transform="matrix(0.7071 0.7071 -0.7071 0.7071 34.4333 -28.375)" class="st2" width="10.2" height="47.6"/>
+	<line class="st2" x1="59.3" y1="12.4" x2="66.5" y2="19.6"/>
+	<polygon class="st2" points="25.7,53.1 38.3,47.8 31.1,40.6 	"/>
+</g>
+<polygon class="st1" points="38.3,47.8 25.7,53.1 31.1,40.6 31.1,40.6 52.7,18.9 52.7,1.6 14.3,1.6 1.5,14.4 1.5,65.6 52.7,65.6 
+	52.7,33.3 "/>
+</svg>

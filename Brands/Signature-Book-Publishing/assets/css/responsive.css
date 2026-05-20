@@ -1,0 +1,412 @@
+@media only screen and (max-width: 1800px) {
+  .bookserv-section {
+    .swiper-button-next {
+      display: none !important;
+    }
+    .swiper-button-prev {
+      display: none !important;
+    }
+  }
+
+  .navbar {
+    .nav-link {
+      font-size: 14px;
+    }
+  }
+
+
+}
+
+@media only screen and (max-width: 1600px) {
+  .navbar {
+    .container-fluid {
+      padding: 0px 30px !important;
+    }
+  }
+}
+
+@media only screen and (max-width: 1400px) {
+  .navbar {
+    padding: 0px;
+    .nav-link {
+      font-size: 12px !important;
+    }
+    .navbar-brand {
+      width: 90px;
+    }
+  }
+
+  .brandSwiper {
+    img {
+      width: 140px !important;
+    }
+  }
+
+  .contactSwiper {
+    img {
+      width: 140px !important;
+    }
+  }
+
+  .hero-section {
+    .hero-form {
+      .form-control {
+        font-size: 12px !important;
+        padding: 8px 12px !important;
+      }
+    }
+  }
+
+  h1 {
+    font-size: 40px !important;
+  }
+  h2 {
+    font-size: 30px !important;
+  }
+  h3 {
+    font-size: 26px !important;
+  }
+  h4 {
+    font-size: 20px !important;
+  }
+  h5 {
+    font-size: 16px !important;
+  }
+  h6 {
+    font-size: 14px !important;
+  }
+
+  .form-contol {
+    padding: 8px 12px !important;
+  }
+
+  p,
+  .form-contol,
+  input,
+  textarea,
+  .dropdown-item,
+  .btn,
+  footer a,
+  .top-header a,
+  li {
+    font-size: 12px !important;
+  }
+
+  .faq-section {
+    .accordion-button,
+    .accordion-collapse {
+      font-size: 14px;
+    }
+  }
+
+  .btn {
+    padding: 8px 22px !important;
+  }
+
+  .review-box {
+    p {
+      margin-bottom: 0px;
+    }
+  }
+
+  .book-review {
+    .review-img {
+      width: 50px;
+    }
+  }
+
+  .genre-section {
+    /* .swiper-slide {
+      max-width: fit-content;
+    } */
+
+    .nav-link {
+      min-width: 100px;
+
+      img {
+        width: 35px;
+        height: 35px;
+      }
+    }
+  }
+
+  .portfolio-section {
+    .nav-link {
+      font-size: 12px;
+    }
+
+    .swiper-wrapper {
+      /* justify-content: center; */
+    }
+
+    img {
+      width: 200px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  .test-section {
+    .test-box {
+      height: auto;
+    }
+    .test-book {
+      height: auto !important;
+      img {
+        height: auto;
+        object-fit: contain;
+      }
+    }
+
+    .profile-img {
+      img {
+        width: 60px;
+      }
+    }
+  }
+
+  .genre-section {
+    .swiper-slide {
+      max-width: none !important;
+    }
+  }
+}
+
+/* @media screen and (min-width: 992px) {
+  .company-section {
+    .swiper-wrapper {
+      transform: none !important;
+    }
+  }
+
+
+} */
+
+@media only screen and (max-width: 992px) {
+  .navbar-brand img,
+  .footer-logo img {
+    width: 110px !important;
+  }
+
+  .navbar {
+    .offcanvas {
+      width: 100%;
+    }
+  }
+
+  .hero-section {
+    padding-top: 150px !important;
+    .hero-form {
+      border-radius: 10px !important;
+      padding: 20px;
+    }
+  }
+
+  .process-section {
+    padding: 0px;
+    padding-top: 30px;
+    .row {
+      background: none !important;
+      min-height: auto !important;
+      padding: 20px 0px !important;
+    }
+
+    .step-1,
+    .step-2,
+    .step-3,
+    .step-4,
+    .step-5 {
+      margin: 0px;
+      margin-bottom: 40px;
+    }
+  }
+
+  /* .company-section {
+    .servicesSwiper {
+      .swiper-wrapper {
+        flex-wrap: nowrap;
+        height: 100%;
+        gap: 0px;
+        justify-content: start;
+      }
+      .swiper-slide {
+        display: inline-block;
+        max-width: none;
+        margin-right: 50px !important;
+        height: auto;
+      }
+
+      .company-box {
+        height: 100%;
+      }
+    }
+  } */
+
+  .portfolio-section {
+    .swiper-wrapper {
+      justify-content: start;
+    }
+
+    .swiper-slide {
+      max-width: none !important;
+    }
+  }
+
+  .test-section {
+    .test-box {
+      gap: 20px;
+      height: auto !important;
+    }
+    .profile-img {
+      img {
+        width: 50px !important;
+      }
+    }
+    .test-book {
+      width: auto !important;
+      height: auto !important ;
+      img {
+        width: 280px !important;
+        height: auto !important;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .fab-group {
+    display: none;
+  }
+  .top-header {
+    display: none !important;
+  }
+
+  .btn {
+    padding: 8px 22px !important;
+  }
+
+  .portfolio-section {
+    .nav-link {
+      width: 100% !important;
+      font-size: 14px;
+    }
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .hero-section {
+    padding-top: 120px !important;
+    .hero-form {
+      .form-control {
+        font-size: 12px !important;
+      }
+    }
+  }
+  .navbar {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    .container-fluid {
+      padding: 0px 5px !important;
+    }
+    .navbar-brand {
+      img {
+        width: 90px;
+      }
+    }
+    .navbar-toggler {
+      width: 40px;
+      height: 30px;
+      font-size: 14px;
+      color: white;
+      background-position: center;
+      background-size: cover;
+    }
+  }
+
+  h1 {
+    font-size: 36px !important;
+  }
+  h2 {
+    font-size: 28px !important;
+  }
+  h3 {
+    font-size: 22px !important;
+  }
+  h4 {
+    font-size: 18px !important;
+  }
+  h5 {
+    font-size: 16px !important;
+  }
+  h6,
+  .accordion-button {
+    font-size: 14px !important;
+  }
+  p,
+  .accordion-collapse,
+  input,
+  textarea,
+  .btn,
+  footer a,
+  .top-header a,
+  li {
+    font-size: 12px !important;
+  }
+
+  section {
+    padding: 30px 0px;
+  }
+
+  .brand-section {
+    padding: 30px 0px;
+  }
+
+  .test-section {
+    .test-box {
+      flex-wrap: wrap;
+      .test-book {
+        img {
+          width: 80px !important;
+        }
+      }
+    }
+  }
+
+  .review-img {
+    img {
+      width: 50px !important;
+    }
+  }
+
+  .genre-section {
+    .nav-link {
+      min-width: 100px;
+      margin: 0px auto;
+      height: 80px;
+      img {
+        width: 30px;
+        height: 30px;
+      }
+    }
+  }
+
+  .company-section {
+    .company-box {
+      width: 300px;
+      margin: 0px auto;
+    }
+  }
+
+  .bookserv-section {
+    .serv-box {
+      margin: 0px !important;
+    }
+  }
+
+  footer {
+    padding-top: 20px !important;
+    .accordion {
+      margin-bottom: 30px;
+    }
+  }
+}

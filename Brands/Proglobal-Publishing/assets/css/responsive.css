@@ -1,0 +1,69 @@
+
+@media only screen and (max-width: 1400px) {
+    h1 {
+        font-size: 40px;
+    }
+    h2 {
+        font-size: 30px;
+    }
+    h3 {
+        font-size: 24px;
+    }
+    h4 {
+        font-size: 20px;
+    }
+    h5 {
+        font-size: 18px;
+    }
+    h6 {
+        font-size: 16px;
+    }
+    p, a, li, .btn, .nav-link, input, label, textarea, select, option {
+        font-size: 12px !important;
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+    
+}
+
+@media only screen and (max-width: 992px) {
+    .hero-section {
+        .row {
+            min-height: auto !important;
+        }
+    }
+    .step-section {
+        .step-box {
+            overflow: hidden !important;
+            margin-bottom: 40px !important;
+        }
+        .step-1 {
+            padding: 0px;
+            border: none !important;
+        }
+        .step-2 {
+            padding: 0px;
+            border: none !important;
+        }
+        .step-num {
+            display: none !important;
+        }
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    
+}
+
+@media only screen and (max-width: 576px) {
+    
+}
+
+
+/* For all small resolution devices including MacBook */
+
+@media (max-width:1800px) and (min-width: 1200px) {
+    
+}
+
